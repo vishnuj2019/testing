@@ -1,1 +1,2 @@
-pnpm test
+pnpm code-rules-check
+pnpm code-format:check
